@@ -1,0 +1,1 @@
+# python-program-to-get-the-transpose-of-matrix-and-print-the-result-in-output-
